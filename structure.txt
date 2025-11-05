@@ -1,0 +1,77 @@
+project/
+├── src/
+│ ├── __init__.py
+│ ├── agents/
+│ │ ├── __init__.py
+│ │ ├── base.py # Classes de base pour les agents
+│ │ └── chat_agent.py # Ton agent principal
+│ │
+│ ├── chains/
+│ │ ├── __init__.py
+│ │ ├── rag_chain.py # Chaîne RAG
+│ │ └── preprocessing.py # Chaînes de prétraitement
+│ │
+│ ├── graphs/
+│ │ ├── __init__.py
+│ │ ├── main_graph.py # Graph LangGraph principal
+│ │ └── nodes/ # Nœuds du graph
+│ │ ├── __init__.py
+│ │ ├── retrieval.py
+│ │ ├── generation.py
+│ │ └── routing.py
+│ │
+│ ├── rag/
+│ │ ├── __init__.py
+│ │ ├── vectorstore.py # Gestion du vector store
+│ │ ├── embeddings.py # Configuration des embeddings
+│ │ ├── retriever.py # Logique de retrieval
+│ │ └── document_loader.py # Chargement des documents
+│ │
+│ ├── prompts/
+│ │ ├── __init__.py
+│ │ ├── templates.py # Templates de prompts
+│ │ └── system_prompts.py # Prompts système
+│ │
+│ ├── models/
+│ │ ├── __init__.py
+│ │ ├── llm.py # Configuration LLM (tu peux facilement jongler avec plusieurs)
+│ │ └── schemas.py # Pydantic schemas
+│ │
+│ ├── utils/
+│ │ ├── __init__.py
+│ │ ├── config.py # Configuration (env vars, etc.)
+│ │ ├── logger.py # Logging
+│ │ └── helpers.py # Fonctions utilitaires
+│ │
+│ └── api/
+│ ├── __init__.py
+│ ├── routes.py # Routes FastAPI/Flask
+│ └── websocket.py # Si tu utilises des websockets
+│
+├── data/
+│ ├── raw/ # Documents source
+│ └── processed/ # Documents traités
+│
+├── tests/
+│ ├── __init__.py
+│ ├── test_agents/
+│ ├── test_rag/
+│ └── test_graphs/
+│
+├── notebooks/ # Jupyter notebooks pour expérimentation
+│ └── experiments.ipynb
+│
+├── scripts/
+│ ├── ingest_data.py # Script pour ingérer des données
+│ └── evaluate.py # Scripts d'évaluation
+│
+├── config/
+│ ├── config.yaml # Configuration principale
+│ └── logging.yaml # Configuration du logging
+│
+├── .env # Variables d'environnement
+├── .env.example
+├── requirements.txt
+├── pyproject.toml # Si tu utilises Poetry
+├── README.md
+└── main.py # Point d'entrée principal
